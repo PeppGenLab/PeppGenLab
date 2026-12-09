@@ -21,4 +21,6 @@ https://library.pepperdine.edu/visit/contact/spaces/gen-lab.htm
 
 https://infoguides.pepperdine.edu/genesislab
 
+https://copierprint.pepperdine.edu/user
+
 ### If you have any inquiries, you can contact us at peppgenesislab@gmail.com
