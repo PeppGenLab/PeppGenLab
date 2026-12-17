@@ -23,7 +23,7 @@ https://infoguides.pepperdine.edu/genesislab
 
 https://copierprint.pepperdine.edu/user
 
-## Our Hours:
-# Mon-Fri: 12:00pm-4:00pm
+# Our Hours:
+### Mon-Fri: 12:00pm-4:00pm
 
 ### If you have any inquiries, you can contact us at peppgenesislab@gmail.com
